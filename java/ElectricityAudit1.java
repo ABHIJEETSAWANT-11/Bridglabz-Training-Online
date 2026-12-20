@@ -3,7 +3,7 @@ public class ElectricityAudit1 {
         int[] months = {180,220,195,310,275,200};
         int peak = 0;
         int sum = 0;
-        double average = 0;
+        double average ;
         int count = 0;
         int month = 0;
 
@@ -26,4 +26,5 @@ public class ElectricityAudit1 {
         System.out.println("Peak Month: Month " + month + " (" + peak + " units)");
         System.out.println("Above-Average Months: " + count);
     }
+
 }
