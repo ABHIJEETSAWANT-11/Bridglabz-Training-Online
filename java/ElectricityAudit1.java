@@ -27,4 +27,5 @@ public class ElectricityAudit1 {
         System.out.println("Above-Average Months: " + count);
     }
 
+
 }
