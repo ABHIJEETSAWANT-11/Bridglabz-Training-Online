@@ -8,7 +8,7 @@ public class ClockAngle {
 
         double angle = Math.abs(hourAngle - minuteAngle);
 
-        if(angle > 180){
+        if (angle > 180) {
             angle = 360 - angle;
         }
 
