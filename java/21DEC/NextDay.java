@@ -1,30 +1,30 @@
-public class Next-Day {
+public class NextDay {
     public static void main(String[] args) {
         int day = 28;
         int month = 2;
         int year = 2024;
         int days;
 
-        if(month == 2){
-            if(year % 400 == 0 || (year % 4 == 0 && year % 100 != 0)){
+        if (month == 2) {
+            if (year % 400 == 0 || (year % 4 == 0 && year % 100 != 0)) {
                 days = 29;
-            }else{
+            } else {
                 days = 28;
             }
-        }else if(month == 4 || month == 6 || month == 9 || month == 11){
+        } else if (month == 4 || month == 6 || month == 9 || month == 11) {
             days = 30;
-        }else{
+        } else {
             days = 31;
         }
 
         day++;
 
-        if(day > days){
+        if (day > days) {
             day = 1;
             month++;
         }
 
-        if(month > 12){
+        if (month > 12) {
             month = 1;
             year++;
         }
