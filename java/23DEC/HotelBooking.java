@@ -54,8 +54,8 @@ public class HotelBooking {
 
         double total = rate * nights;
 
-        System.out.printf("Nightly Rate : Rs %.2f%n"+ rate);
-        System.out.printf("%d-Night Total: Rs %.2f"+ nights+ total);
+        System.out.printf("Nightly Rate : Rs %.2f%n", rate);
+        System.out.printf("%d-Night Total: Rs %.2f", nights, total);
 
         sc.close();
     }

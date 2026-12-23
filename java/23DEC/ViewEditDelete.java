@@ -26,5 +26,3 @@ public class ViewEditDelete {
         sc.close();
     }
 }
-
- 
